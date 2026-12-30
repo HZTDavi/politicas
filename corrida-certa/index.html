@@ -19,7 +19,7 @@
 <body>
 <main>
 <h1>Política de privacidade do Corrida Certa</h1>
-<p class="data">Atualizada em 29 de dezembro de 2026</p>
+<p class="data">Atualizada em 30 de dezembro de 2026</p>
 
 <p>O Corrida Certa é um app para motoristas de aplicativo. Ele avalia as ofertas de corrida na hora e mostra se elas valem a pena. Esta página explica quais dados o app usa, onde eles ficam e quais são os seus direitos, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018).</p>
 
@@ -51,10 +51,14 @@
 </ul>
 <p>O conteúdo da tela e o texto lido <b>não</b> são enviados. Esses dados vão criptografados (HTTPS) e o Google não os repassa a terceiros. Saiba mais na <a href="https://developers.google.com/ml-kit/android-data-disclosure">página de dados do ML Kit</a>.</p>
 
+<h2>2.2 Registro de erros do app</h2>
+<p>A partir da versão 0.5.1, quando o app da Play Store trava ou dá erro, ele envia ao <b>Firebase Crashlytics</b>, do Google, um registro técnico para corrigirmos o problema: tipo do erro, o ponto do programa em que aconteceu, modelo do celular, versão do Android e do app, e um identificador da instalação. O registro <b>não</b> leva o seu nome, e-mail ou telefone, nem prints ou ofertas lidas. O Google guarda esses registros por 90 dias.</p>
+
 <h2>3. Dados da sua conta e da assinatura</h2>
 <p>Para usar o app, você cria uma conta com e-mail e senha ou entra com o Google. Guardamos no nosso servidor (Google Firebase) <b>só</b> o necessário para a conta e a assinatura funcionarem:</p>
 <ul>
   <li><b>nome e e-mail</b>, para identificar a sua conta e mandar o código de confirmação;</li>
+  <li><b>telefone (WhatsApp)</b>, só se você quiser informar, para ajudarmos você com o app. Você pode apagar o número quando quiser em Minha conta;</li>
   <li><b>uma marca embaralhada do seu celular</b>, feita a partir do identificador do Android, para o teste grátis valer uma vez só por aparelho e evitar fraude;</li>
   <li><b>plano, situação, validade e pagamentos da assinatura</b> (número do pedido, valor e data), informados pelo Google Play;</li>
   <li><b>indicações:</b> o seu código, qual código você usou e se o mês grátis já foi liberado. Quem indicou você não vê seu nome nem seu e-mail.</li>
@@ -67,7 +71,8 @@
 <p>Não vendemos nem compartilhamos seus dados com ninguém para propaganda. Os únicos serviços que tratam dados em nosso nome são:</p>
 <ul>
   <li><b>Google Firebase</b>: login, servidor da conta e registro da assinatura;</li>
-  <li><b>Gmail</b>: envio do código de confirmação para o seu e-mail;</li>
+  <li><b>Firebase Crashlytics</b>: registro de erros do app (item 2.2);</li>
+  <li><b>Gmail</b>: envio do código de confirmação para o seu e-mail e respostas às suas dúvidas;</li>
   <li><b>Google Play</b>: cobrança da assinatura;</li>
   <li><b>Google ML Kit</b>: dados técnicos da leitura por imagem (item 2.1).</li>
 </ul>
